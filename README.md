@@ -292,6 +292,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [InferenceBench](https://inferencebench.io) - compare LLM inference cost, GPU economics, and performance across models, GPUs, and cloud providers, with ROI, break-even, and scaling analysis
 - [LLM Versus](https://llmversus.vercel.app) — Side-by-side AI model comparisons with API pricing, benchmarks and buying guides.
 - [Devtoolwatch Board](https://index.devtoolwatch.com/) - tracks 500+ AI developer tools and ranks them weekly by new GitHub stars and npm/PyPI download growth
+- [Models Rank](https://modelsrank.org/en/) - a deliberately simple AI model leaderboard that answers three questions: which model is smartest, fastest and cheapest; compiles third-party evaluations such as Artificial Analysis, updated weekly, in English and Chinese ([source](https://github.com/Samuel-Shek/modelsrank))
 
 ### Libraries
 - [aisuite](https://github.com/andrewyng/aisuite) ![GitHub Repo stars](https://img.shields.io/github/stars/andrewyng/aisuite?style=plastic) - simple, unified interface to multiple Generative AI providers, by Andrew Ng Team
@@ -337,6 +338,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Tinker](https://thinkingmachines.ai/blog/announcing-tinker/) - a flexible API for fine-tuning language models, by Thinking Machines
 - [Chronos-2](https://www.amazon.science/blog/introducing-chronos-2-from-univariate-to-universal-forecasting) - forecast single time series, multiple related time series, and time series influenced by external factors, all without needing extra training
 - [Safeguard](https://github.com/lukeslp/oss-safeguard-ux) ![GitHub Repo stars](https://img.shields.io/github/stars/lukeslp/oss-safeguard-ux?style=plastic) - web interface for OpenAI's gpt-oss-safeguard-20b content safety model. Streams reasoning verdicts, provides policy customization for 8 safety categories, fully keyboard navigable and screen reader compatible (WCAG 2.1 AA)
+- [json-schema-for-llms](https://github.com/carmenaresearch/json-schema-for-llms) - a TypeScript library that turns JSON too large for a context window into a short JSON Schema with counts, ranges and example records, so the model can write a parser for the full data, by Carmena Research
 
 ### Agents
 - [Agents for financial services](https://www.anthropic.com/news/finance-agents) - ten ready-to-run agent templates for the most time-consuming work in financial services: building pitchbooks, screening KYC files, and closing the books at month-end, by Anthropic
@@ -424,6 +426,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [WrenAI](https://github.com/Canner/WrenAI) - open-source Text-to-SQL solutionf or data teams to get results and insights faster by asking business questions without writing SQL
 - [Defog](https://defog.ai/blog/open-sourcing-sqlcoder/) - a state-of-the-art LLM for converting natural language questions to SQL queries, which outperforms major open-source models and slightly outperforms gpt-3
 - [AI Math Solver](https://mathsolver.help) - Free AI math solver with step-by-step explanations
+- [MathGPT (mathssolvergpt.com)](https://mathssolvergpt.com/en) - Free step-by-step AI math solver for algebra, calculus and word problems.
 - [v0](https://v0.dev/) - a generative user interface system. It generates copy-and-paste friendly React code based on Shadcn UI and Tailwind CSS that people can use in their projects, by Vercel Labs
 - [SafeCoder](https://huggingface.co/blog/safecoder) - a code assistant solution built for the enterprise. In marketing speak: “your own on-prem GitHub copilot”, by Hugging Face
 - [Code Llama](https://ai.meta.com/blog/code-llama-large-language-model-coding/) - a state-of-the-art LLM capable of generating code, and natural language about code, from both code and natural language prompts, by MetaAI
@@ -483,7 +486,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 [Catbird](https://www.catbird.ai/)|[Morph Studio](https://www.morphstudio.com/)|[Kaiber](https://kaiber.ai/)|[Didimo](https://www.didimo.co/)|[Midjourney PromptHelper1](https://promptfolder.com/midjourney-prompt-helper/)|
 [BlueWillow](https://www.bluewillow.ai/)||[Invideo](https://invideo.io/)|[Scenario](https://www.scenario.com/) - Assets|[Midjourney PromptHelper2](https://midjourney-prompt-helper.netlify.app/)|
 [Lexica](https://lexica.art/)||[Moonvalley](https://moonvalley.ai/)|[Skybox](https://skybox.blockadelabs.com/) - World-building|[FlowGPT](https://flowgpt.com/)|
-[Imgcreator](https://imgcreator.zmo.ai/)||[ilumine AI](https://ilumine.ai/)|[Bezi](https://www.bezi.com/ai) - 3D Assets|
+[Imgcreator](https://imgcreator.zmo.ai/)||[ilumine AI](https://ilumine.ai/)|[Bezi](https://www.bezi.com/ai) - 3D Assets|[Prompt Generator](https://trypromptgenerator.com)|
 [Craiyon](https://www.craiyon.com/)||[LTX Studio](https://ltx.studio/)|[Charmed](https://charmed.ai/) - 3D Assets|
 
 ## Text-to-image
@@ -607,6 +610,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Vidney](https://vidney.ai/) - freemium workspace with 40+ video and image models (Kling, Veo, Seedance, Wan, Grok Imagine, Nano Banana) on one credit balance; text, image or reference to video, with the cost shown before each run
 - [RefVid](https://refvid.com/) - upload 1-10 photos of a character or product once, then generate videos (Kling 4, Kling 3.0 Omni, Seedance 2.5, Wan 3.0 and other models) that keep it the same in every shot; templates for product ads, UGC and character series (free first clip, pay-as-you-go)
 - [Twistavo](https://twistavo.com/) - paid AI video studio for character swap: replace a person in a real video from 1 to 4 photos, plus AI influencer videos and many video and image models on one credit balance; plans from $3.99/month
+- [MartLLM](https://martllm.com/models) - pay-as-you-go API: one key for video models (Kling, Veo 3.1, Seedance 2.0, Wan 2.7, Vidu Q3, Hailuo 02) plus image, music and text models; a job's price can be quoted before it runs (prepaid credit, no subscription)
 - [Pyramid Flow](https://pyramid-flow.github.io/) - a training-efficient Autoregressive Video Generation model based on Flow Matching
 - [Videolulu](https://videolulu.com/) - create engaging content in popular formats for TikTok, Instagram, and YouTube
 - [GoVidify](https://govidify.ai) - an AI-powered tool that turns your written content into short-form videos for TikTok, YouTube, and Instagram
@@ -790,6 +794,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Vscoped](https://vscoped.com/) - effortlessly transcribe your video content to boost click-through rates and watch time
 - MERT, [Code](https://github.com/yizhilll/MERT), [Demo: HF](https://huggingface.co/spaces/m-a-p/Music-Descriptor) - an Acoustic Music Understanding Model with Large-Scale Self-supervised Training
 - [Arcmira](https://arcmira.com/) - YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. ([docs](https://arcmira.com/docs))
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/) - get YouTube transcripts with timestamps and export SRT, VTT, JSON, CSV, Markdown or TXT, plus search, channels and playlists. ([docs](https://getyoutubetranscript.com/docs))
 - [Ecoute](https://github.com/SevaSk/ecoute) - a live transcription tool that provides real-time transcripts for both the user's microphone input (You) and the user's speakers output (Speaker) in a textbox. It also generates a suggested response using OpenAI's GPT-3.5 for the user to say based on the live transcription of the conversation
 - [SadTalker: Demo](https://huggingface.co/spaces/vinthony/SadTalker) - Stylized Audio-Driven Single Image Talking Face Animation
 - [Recast](https://www.letsrecast.ai/) - turn your want-to-read articles into rich audio summaries
