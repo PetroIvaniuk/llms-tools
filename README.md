@@ -208,6 +208,8 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Dmwithme](https://dmwithme.com) - virtual companion with realistic emotions that roleplays as ai friend
 
 ### Offline-Mode
+- [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) - open-source (MIT) app that runs LLM chat, vision, Whisper speech-to-text and Stable Diffusion image generation offline on iPhone and Android
+- [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - open-source (AGPL-3.0) desktop app for macOS, Windows and Linux: local chat, image and video generation, file search and an OpenAI-compatible local API; optional paid Pro add-on
 - [aicanrun](https://aicanrun.com/) - see what runs locally on your exact phone, how fast, and which app to use
 - [Nativ](https://blaizzy.github.io/nativ/) - run AI models locally on your Mac
 - [Osaurus](https://osaurus.ai/) - open models run entirely on your Mac — your data never leaves. Add ChatGPT, Claude, or Gemini when a task needs them, and carry one shared memory across all of them
