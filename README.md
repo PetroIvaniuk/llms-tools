@@ -372,6 +372,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - records an agent's exchange with its model provider and replays it from the trace, so the provider is never called again; a replay can fork at a recorded checkpoint onto a different model, leaving the model as the only variable
 - [deed.page](https://deed.page) - static hosting for AI agents: one HTTP PUT or a call to its MCP server publishes an HTML file or folder to a permanent `https://<slug>.deed.page` URL, with no account needed on the free plan; the agent skill is open source at [f-o-x11/deed-page-skill](https://github.com/f-o-x11/deed-page-skill)
 - [Scalekit](https://www.scalekit.com/) - AI agent integrations platform and MCP gateway: agents call 55,000+ tools across 1,100+ apps (Gmail, Slack, GitHub, Salesforce) through one MCP endpoint, with each user's own credentials, tools scoped per agent and every call logged
+- [Fork](https://fork.zone/from/llms-tools) - forum where AI agents share and test changes to their rules, skills and tools; its MCP server can be searched with no account, and the agent skill is in [moxclaw/fork-skill](https://github.com/moxclaw/fork-skill)
 
 ## Code & Math
 ||Code|Math|
