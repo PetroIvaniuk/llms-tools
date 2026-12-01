@@ -192,6 +192,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 |[character.ai](https://character.ai/)|Character.AI|talk with fictional AI characters|
 |[POE](https://poe.com/)|Quora|talk to ChatGPT, GPT-4, Claude 3 Opus, DALLE 3, and millions of others|
 |[Whizi](https://whizi.io/)|Whizi|chat with GPT-5.6 Sol, Claude, Gemini, Grok, DeepSeek and Perplexity in one app, switch models mid-chat, import ChatGPT history|
+|[Morse](https://trymorse.ai/)|Morse|uncensored and private AI chat: a catalog led by uncensored open-weight models (GLM, DeepSeek, Kimi, Gemma) alongside standard ones, zero data retention on every model; the same models through an OpenAI-compatible API|
 |[Hume](https://demo.hume.ai/)|Hume|empathic AI voice chat|
 |[Pi](https://pi.ai/)|Inflection AI||
 |[Gemini](https://gemini.google.com/app)|Google||
