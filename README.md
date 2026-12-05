@@ -294,6 +294,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [LLM Versus](https://llmversus.vercel.app) — Side-by-side AI model comparisons with API pricing, benchmarks and buying guides.
 - [Devtoolwatch Board](https://index.devtoolwatch.com/) - tracks 500+ AI developer tools and ranks them weekly by new GitHub stars and npm/PyPI download growth
 - [Models Rank](https://modelsrank.org/en/) - a deliberately simple AI model leaderboard that answers three questions: which model is smartest, fastest and cheapest; compiles third-party evaluations such as Artificial Analysis, updated weekly, in English and Chinese ([source](https://github.com/Samuel-Shek/modelsrank))
+- [Free LLM API Hub](https://freellmapihub.com/) - open dataset (MIT) of free tiers and trial credits across LLM API providers, each entry dated and sourced to the provider's docs, with a no-auth JSON API
 
 ### Libraries
 - [aisuite](https://github.com/andrewyng/aisuite) ![GitHub Repo stars](https://img.shields.io/github/stars/andrewyng/aisuite?style=plastic) - simple, unified interface to multiple Generative AI providers, by Andrew Ng Team
