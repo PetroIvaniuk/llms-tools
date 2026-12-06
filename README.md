@@ -615,6 +615,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [RefVid](https://refvid.com/) - upload 1-10 photos of a character or product once, then generate videos (Kling 4, Kling 3.0 Omni, Seedance 2.5, Wan 3.0 and other models) that keep it the same in every shot; templates for product ads, UGC and character series (free first clip, pay-as-you-go)
 - [Twistavo](https://twistavo.com/) - paid AI video studio for character swap: replace a person in a real video from 1 to 4 photos, plus AI influencer videos and many video and image models on one credit balance; plans from $3.99/month
 - [MartLLM](https://martllm.com/models) - pay-as-you-go API: one key for video models (Kling, Veo 3.1, Seedance 2.0, Wan 2.7, Vidu Q3, Hailuo 02) plus image, music and text models; a job's price can be quoted before it runs (prepaid credit, no subscription)
+- [Giky API](https://gikyapi.com/) - paid, prepaid REST API for generating short videos from text prompts and reference images; submit a job with a Bearer API key and poll its status and output by task ID ([video docs](https://gikyapi.com/docs/videos/))
 - [Pyramid Flow](https://pyramid-flow.github.io/) - a training-efficient Autoregressive Video Generation model based on Flow Matching
 - [Videolulu](https://videolulu.com/) - create engaging content in popular formats for TikTok, Instagram, and YouTube
 - [GoVidify](https://govidify.ai) - an AI-powered tool that turns your written content into short-form videos for TikTok, YouTube, and Instagram
