@@ -628,6 +628,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Odyssey](https://odyssey.systems/) - Hollywood-grade visual AI
 - [VideoPoet](https://research.google/blog/videopoet-a-large-language-model-for-zero-shot-video-generation/) - a large language model for zero-shot video generation, by Google Reasearch
 - [Character-1](https://www.hedra.com/) - model allows you to create lip-synced videos to any audio from a still image; imagine worlds, characters and stories with complete creative control, by Hedra
+- [Talking Pet App](https://talkingpetapp.com/) - turns one pet photo into a lip-synced talking or singing video (up to 30s, 720p, no watermark, supports two pets singing together in one photo, 43 songs); includes a free browser [Dog & Cat Translator](https://talkingpetapp.com/dog-translator/) and $4.99 one-time pay-per-video pricing with no subscription
 - [Showrunner](https://www.showrunner.xyz/) - AI platform designed to let you create an animated TV episode with just a prompt
 - [Luma Dream Machine](https://lumalabs.ai/dream-machine) - an AI model that makes high quality, realistic videos fast from text and images, by Lumalabs
 - [Kling](https://kling.kuaishou.com/) - video generation with enhanced features and quality
