@@ -679,6 +679,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Luphra](https://www.luphra.com/) - prompt-to-matter: text/sketch to editable 3D and manufactured physical products
 - [objekto.io](https://objekto.io/en) - turns a few words, a photo or a sketch into a multi-part, print-ready 3D model (parametric CAD with printability checks, an exploded view and an assembly guide), then has it 3D printed and delivered in France
 - [Image3D](https://image3d.io/) - generate 3D assets from images with GLB, OBJ, STL, and PLY exports
+- [Modelfy 3D](https://modelfy.art/) - generate textured 3D models from a single image or text prompt with GLB, OBJ, STL, and USDZ exports
 - [Generative 3D API Toolkit](https://www.shutterstock.com/discover/generative-ai-3d) - generate 3D models, materials, and HDRIs at the speed of your imagination. Supercharge your 3D workflow with our groundbreaking Gen3D toolkit from Shutterstock powered by NVIDIA
 - [Seele AI](https://www.seeles.ai/) - input text to generate playable 3D Games and Asserts
 - [Stable Fast 3D](https://stability.ai/news/introducing-stable-fast-3d) - generates high-quality 3D assets from a single image, by Stability AI
