@@ -676,6 +676,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [backflip](https://www.backflip.ai/) - AI 3D design tools for the physical world
 - [cadwithai](https://www.cadwithai.com/) - a tool that allows users to create and edit CAD models using an AI chatbot to enhance efficiency and creativity in design work
 - [Meshy](https://www.meshy.ai/) - create stunning 3D models with AI
+- [Mint Modeler](https://mint.gg/free-ai-3d-model-generator) - AI 3D model generator (text/image to GLB) with 8,500+ free CC0 3D models and a hosted 3D MCP server (`https://mcp.mint.gg/mcp`)
 - [Luphra](https://www.luphra.com/) - prompt-to-matter: text/sketch to editable 3D and manufactured physical products
 - [objekto.io](https://objekto.io/en) - turns a few words, a photo or a sketch into a multi-part, print-ready 3D model (parametric CAD with printability checks, an exploded view and an assembly guide), then has it 3D printed and delivered in France
 - [Image3D](https://image3d.io/) - generate 3D assets from images with GLB, OBJ, STL, and PLY exports
