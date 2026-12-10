@@ -21,6 +21,8 @@ Jürgen Schmidhuber's Post: [The NobelPrizeinPhysics2024 for Hopfield & Hinton r
 [![DeepLearning.AI](https://img.shields.io/badge/DeepLearning.AI%20|%20Andrew%20Ng-E73946?style=for-the-badge)](https://learn.deeplearning.ai/)  [![LangChain](https://img.shields.io/badge/LangChain%20Academy-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)](https://academy.langchain.com/collections)  [![Anthropic](https://img.shields.io/badge/Anthropic%20Academy-FFD700?style=for-the-badge&logo=anthropic&logoColor=black)](https://anthropic.skilljar.com)
 
 ### Video
+
+- [Muart API](https://muart.ai/models) - Unified multimodal AI API gateway and stateless remote MCP server for image, video, and audio generation.
 [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy)\
 -- [State of GPT](https://youtu.be/bZQun8Y4L2A), [[1hr Talk] Intro to Large Language Models](https://youtu.be/zjkBMFhNj_g?si=Q30PHie5Ls_aqEFY), [How I use LLMs](https://youtu.be/EWvNQjAaOHw?si=HI1Z0GO4CDgcBVj5)\
 Andrew Ng: [Opportunities in AI - 2023](https://youtu.be/5p248yoa3oE?si=LJQTHeOF-XUQB72U), [AI Dev 25: Code, learn, connect](https://www.youtube.com/playlist?list=PLkDaE6sCZn6EYD2iP6xvi7c3zSbJXi0_jZT)\
