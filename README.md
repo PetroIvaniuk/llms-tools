@@ -670,6 +670,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [DragDiffusion](https://yujun-shi.github.io/projects/dragdiffusion.html) - Harnessing Diffusion Models for Interactive Point-based Image Editing
 - [In-N-Out: Face Video Inversion and Editing with Volumetric Decomposition](https://in-n-out-3d.github.io/) - our core idea is to represent the face in a video using two neural radiance fields, one for in-distribution and the other for out-of-distribution data, and compose them together for reconstruction
 - [High-Resolution Video Synthesis with Latent Diffusion Models](https://research.nvidia.com/labs/toronto-ai/VideoLDM/) - Latent Diffusion Models (LDMs) enable high-quality image synthesis while avoiding excessive compute demands by training a diffusion model in a compressed lower-dimensional latent space, by NVIDIA
+- [FrameSprite](https://www.framesprite.com/) - AI 2D game sprite sheet and animation generator with chroma-key transparency, loop frame timing, and free browser sprite tools (freemium)
 
 ## 3D
 - [Stable Point Aware 3D](https://stability.ai/news/stable-point-aware-3d) - real-time editing and complete structure generation of a 3D object from a single image, by by Stability AI
