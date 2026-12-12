@@ -397,6 +397,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Grok Build](https://github.com/xai-org/grok-build) - terminal-based AI coding agent
 - [Cline](https://cline.bot/) - the Open Coding Agent
 - [Orchestrator](https://orchestrator.inc/) - desktop app (macOS, Windows, Linux) that runs Claude Code, Codex and other coding agents in parallel git worktrees and sends failed CI checks and review comments back to the agent that owns the PR; open source at [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)
+- [Meldom](https://meldom.com/) - desktop app (macOS, Windows) where your coding agents work side by side, each chat in its own isolated workspace, with a review step before changes land and phone apps for answering agents while you're away
 
 ### Security
 - [Project Glasswing](https://www.anthropic.com/glasswing) - securing critical software for the AI era, by Anthropic
