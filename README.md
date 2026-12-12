@@ -211,6 +211,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [aicanrun](https://aicanrun.com/) - see what runs locally on your exact phone, how fast, and which app to use
 - [Nativ](https://blaizzy.github.io/nativ/) - run AI models locally on your Mac
 - [Osaurus](https://osaurus.ai/) - open models run entirely on your Mac — your data never leaves. Add ChatGPT, Claude, or Gemini when a task needs them, and carry one shared memory across all of them
+- [Atlara](https://atlara.ai/) - local-first AI: the desktop app runs open models (DeepSeek, GLM, Qwen) on your own computer, and the same OpenAI-compatible API at `api.atlara.ai` serves them in the cloud; one key also covers Claude, GPT and Gemini
 - [сonductor](https://conductor.build/) - a Mac app that lets you run a bunch of Claude Codes at once
 - [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery) - an experimental app that puts the power of cutting-edge Generative AI models directly into your hands, running entirely on your Android (available now) and iOS (coming soon) devices
 - [msty](https://msty.app/) - the easiest way to use local and online AI models
