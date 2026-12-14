@@ -397,6 +397,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Grok Build](https://github.com/xai-org/grok-build) - terminal-based AI coding agent
 - [Cline](https://cline.bot/) - the Open Coding Agent
 - [Orchestrator](https://orchestrator.inc/) - desktop app (macOS, Windows, Linux) that runs Claude Code, Codex and other coding agents in parallel git worktrees and sends failed CI checks and review comments back to the agent that owns the PR; open source at [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)
+- [Orkas](https://github.com/Orkas-AI/Orkas) - open-source desktop workspace for macOS and Windows. Its Commander plans and coordinates work, and the built-in ProductDeveloper reads the repository, edits code and runs checks.
 
 ### Security
 - [Project Glasswing](https://www.anthropic.com/glasswing) - securing critical software for the AI era, by Anthropic
