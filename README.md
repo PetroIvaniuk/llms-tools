@@ -678,6 +678,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Meshy](https://www.meshy.ai/) - create stunning 3D models with AI
 - [Luphra](https://www.luphra.com/) - prompt-to-matter: text/sketch to editable 3D and manufactured physical products
 - [objekto.io](https://objekto.io/en) - turns a few words, a photo or a sketch into a multi-part, print-ready 3D model (parametric CAD with printability checks, an exploded view and an assembly guide), then has it 3D printed and delivered in France
+- [Stlify AI](https://stlify.ai/) - turns one photo or a short text prompt into a textured 3D model with STL, OBJ, GLB and FBX downloads for 3D printing and game engines, with a REST API, a remote MCP server and a free in-browser [STL viewer](https://stlify.ai/stl-viewer)
 - [Image3D](https://image3d.io/) - generate 3D assets from images with GLB, OBJ, STL, and PLY exports
 - [Generative 3D API Toolkit](https://www.shutterstock.com/discover/generative-ai-3d) - generate 3D models, materials, and HDRIs at the speed of your imagination. Supercharge your 3D workflow with our groundbreaking Gen3D toolkit from Shutterstock powered by NVIDIA
 - [Seele AI](https://www.seeles.ai/) - input text to generate playable 3D Games and Asserts
@@ -706,7 +707,6 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [HiFA](https://hifa-team.github.io/HiFA-site/) - High-fidelity Text-to-3D with Advanced Diffusion Guidance
 - [AutoRecon](https://zju3dv.github.io/autorecon/) - a framework named for the automated discovery and reconstruction of an object from multi-view images
 - [BITE](https://bite.is.tue.mpg.de/) - enables 3D shape and pose estimation of dogs from a single input image. The model handles a wide range of shapes and breeds, as well as challenging postures far from the available training poses, like sitting or lying on the ground
-- [CSM (Common Sense Machines)](https://3d.csm.ai/) - generate your own textured 3D assets
 - [MotionGPT: Human Motion as Foreign Language](https://motion-gpt.github.io/) - a unified, versatile, and user-friendly motion-language model to handle multiple motion-relevant tasks
 - [PanoHead: Geometry-Aware 3D Full-Head Synthesis in 360°](https://sizhean.github.io/panohead) - the first 3D-aware generative model that enables high-quality view-consistent image synthesis of full heads in 360° with diverse appearance and detailed geometry using only in-the-wild unstructured images for training
 - [AvatarBooth](https://zeng-yifei.github.io/avatarbooth_page/) - a text-to-3D model. It creates an animatable 3D model with your word description. Also, it can generate customized model with 4~6 photos from your phone or a character design generated from diffusion model
