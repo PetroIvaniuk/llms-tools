@@ -561,6 +561,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Text2Infographic](https://text2infographic.com/) - converts your written content into eye-catching infographics without any need for design skills
 - [VDraw](https://vdraw.ai/) - generate and edit images effortlessly with AI — turn your ideas into stunning visuals
 - [APPLORE](https://applore.app/ai-app-icon-generator) - AI app icon generator that uses 18,000+ real App Store / Google Play icons as style references, then exports every iOS/Android size
+- [Hang a Masterpiece](https://hangamasterpiece.com/your-room) - upload a photo of your room and an AI assistant suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale, then prints them framed to order
 
 ### Watermarks
 - [SynthID](https://deepmind.google/technologies/synthid/), [SynthID Text](https://huggingface.co/blog/synthid-text) - watermarks and identifies AI-generated content by embedding digital watermarks directly into AI-generated images, audio, text or video, by Google DeepMind and Hugging Face
