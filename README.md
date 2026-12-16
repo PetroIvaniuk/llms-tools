@@ -791,6 +791,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Chatter](https://chatter.hume.ai/) - an interactive podcast, by Hume
 - [OpenVoice](https://huggingface.co/spaces/myshell-ai/OpenVoice), [OpenVoice2](https://huggingface.co/myshell-ai/OpenVoiceV2) - a versatile instant voice cloning approach that requires only a short audio clip from the reference speaker to replicate their voice and generate speech in multiple languages
 - [Voice Engine](https://openai.com/blog/navigating-the-challenges-and-opportunities-of-synthetic-voices) - a model for creating custom voices, by OpenAI 
+- [Name in Tune](https://nameintune.com/) - creates personalized English song gifts from names and memories, with editable lyrics, MP3/WAV downloads and private gift pages; paid one-time packs from $9.
 - [Udio](https://www.udio.com/) - discover, create, and share music with the world
 - [Image to SFX](https://huggingface.co/spaces/fffiloni/Image2SFX-comparison) - compare sound effects generation models from image caption
 - [DubbingAI](https://dubbing-ai.com/) - AI tool can convert your voice into high-quality cloned voices—from celebrities to your favorite gaming characters—in real time
