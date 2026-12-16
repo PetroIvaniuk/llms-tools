@@ -621,6 +621,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [shortshort](https://www.shortshort.io) - turns one long talk, podcast, or course into vertical 9:16 shorts with word-by-word captions
 - [Ziztu Clip Maker](https://getziztu.com/clipper) - turns a YouTube, Twitch or Kick link (up to 10 hours) into vertical clips with word-timed captions, hook titles and facecam layouts; also works inside Claude through an MCP connector
 - [Imagera](https://imagera.ai) - AI studio for video, images, voice and music; Character IDs keep one face or product consistent across shots, and AI Smart Director turns one prompt into an edited multi-shot video
+- [Vidmoat](https://vidmoat.com/?utm_source=llms-tools&utm_medium=directories-bot&utm_campaign=2026-12-16-pm) - hosted AI video editor: an agent edits your own footage from a plain-language brief on a real timeline you can still change (captions, colour, music, voiceover, AI shots); free plan, plus MCP and REST API for agents
 - [hotshot](https://hotshot.co/release) - a large-scale diffusion transformer model that serves as the foundation for our upcoming consumer product
 - [ClipAnything](https://www.opus.pro/clipanything) - the first-ever multimodal AI clipping that lets you clip any moment from any video using visual, audio, and sentiment cues, by Opus
 - [Flow Studio](https://flowgpt.com/) - uses AI to transform your text prompts into visually captivating short films and videos
