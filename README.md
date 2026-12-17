@@ -659,6 +659,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Klap](https://klap.app/) - a tool that analyzes the video and finds short clips
 - [Lalamu](https://lalamu.studio/demo) - low-quality video lip sync with preselected videos/video templates (take clips from videos, give the video new audio, and then the lips will sync up to that new audio within the video)
 - [D-ID](https://www.d-id.com/) - uses generative AI to create customized videos featuring talking avatars at a touch of a button for businesses and creators.
+- [SpokesX](https://www.spokesx.com/) - paid AI spokesperson and prompt-based marketing video workspace with isolated brand spaces, reusable AIGC actors, Seedance / Veo / Nano Banana 2 models with upfront credit quotes, pre-publish review, and 7 free no-login browser planning tools; plans from $35/month billed yearly ($49/month monthly)
 - [Rooms.xyz](https://rooms.xyz) - create & remix interactive rooms from your browser
 - [Wonder Dynamics](https://wonderdynamics.com/) - an AI tool that automatically animates, lights, and composes CG characters into a live-action scene
 - [REVELxyz](https://www.revel.xyz/animai) - a tool for creating Animated Avatars from a single photo
