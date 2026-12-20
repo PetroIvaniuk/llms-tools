@@ -801,6 +801,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - MERT, [Code](https://github.com/yizhilll/MERT), [Demo: HF](https://huggingface.co/spaces/m-a-p/Music-Descriptor) - an Acoustic Music Understanding Model with Large-Scale Self-supervised Training
 - [Arcmira](https://arcmira.com/) - YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. ([docs](https://arcmira.com/docs))
 - [GetYouTubeTranscript](https://getyoutubetranscript.com/) - get YouTube transcripts with timestamps and export SRT, VTT, JSON, CSV, Markdown or TXT, plus search, channels and playlists. ([docs](https://getyoutubetranscript.com/docs))
+- [TranscriptFetch](https://transcriptfetch.com/) - one transcript API for YouTube, TikTok and Instagram, from one video to whole channels, with AI audio transcription when a video has no captions, plus search and monitors. ([docs](https://transcriptfetch.com/docs))
 - [Ecoute](https://github.com/SevaSk/ecoute) - a live transcription tool that provides real-time transcripts for both the user's microphone input (You) and the user's speakers output (Speaker) in a textbox. It also generates a suggested response using OpenAI's GPT-3.5 for the user to say based on the live transcription of the conversation
 - [SadTalker: Demo](https://huggingface.co/spaces/vinthony/SadTalker) - Stylized Audio-Driven Single Image Talking Face Animation
 - [Recast](https://www.letsrecast.ai/) - turn your want-to-read articles into rich audio summaries
