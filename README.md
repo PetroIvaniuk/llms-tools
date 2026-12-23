@@ -929,6 +929,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [guidde](https://www.guidde.com/) - create documentation/presentation/FAQ from captured video
 - [Gamma](https://gamma.app/) - create visually appealing presentations
 - [Tome](https://tome.app/) - create a compelling starting point for your presentation in minutes
+- [Pagora](https://trypagora.com/) - turns PDFs, Word docs, summary spreadsheets, notes, and rough PPTX drafts into slide decks for online presenting or editable PowerPoint (.pptx) export
 
 ## Income
 - [Poe](https://techcrunch.com/2024/04/09/poe-introduces-a-price-per-message-revenue-model-for-ai-bot-creators/) - price-per-message revenue model for AI bot creators
