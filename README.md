@@ -610,6 +610,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [Haiper](https://haiper.ai/) - simplifies video creation with text-to-video, image-to-video, and video enhancement options
 - [Hailuo AI](https://hailuoai.video/) - Image-to-Video
 - [Pixwit](https://pixwit.ai/) - AI photo-to-video and meme dance effects generator (freemium)
+- [LobbyClip](https://www.lobbyclip.com/) - creates short AI duo videos from two photos of friends, couples or pets; paid one-time credits, with a limited one-lifetime Google-sign-in trial.
 - [MaxVideoAI](https://maxvideoai.com/pay-as-you-go-ai-video-generator) - paid, pay-as-you-go workspace for text-to-video, image-to-video, and model comparison with pricing shown before generation
 - [Vidney](https://vidney.ai/) - freemium workspace with 40+ video and image models (Kling, Veo, Seedance, Wan, Grok Imagine, Nano Banana) on one credit balance; text, image or reference to video, with the cost shown before each run
 - [RefVid](https://refvid.com/) - upload 1-10 photos of a character or product once, then generate videos (Kling 4, Kling 3.0 Omni, Seedance 2.5, Wan 3.0 and other models) that keep it the same in every shot; templates for product ads, UGC and character series (free first clip, pay-as-you-go)
