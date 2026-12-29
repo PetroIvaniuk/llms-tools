@@ -417,6 +417,7 @@ AWS|[Titan](https://aws.amazon.com/bedrock/amazon-models/titan/)|[Nova](https://
 - [MathGPT](https://math-gpt.org/) - simplifies math problems with step-by-step solutions
 - [neo](https://heyneo.so/blog) - a fully autonomous Machine Learning Engineer
 - [bolt.new](https://bolt.new/) - prompt, run, edit, and deploy full-stack web apps
+- [Krut AI](https://krut.ai/) - turns a plain-English description into a full-stack Next.js app with Google sign-in and PostgreSQL, hosted on your own domain
 - [The AI Scientist](https://github.com/SakanaAI/AI-Scientist) - Towards Fully Automated Open-Ended Scientific Discovery
 - [Dracarys](https://huggingface.co/abacusai/Dracarys-72B-Instruct) - a new family of open LLMs for coding, by Abacus.AI
 - [MathPile](https://gair-nlp.github.io/MathPile/) - a diverse and high-quality math-centric corpus comprising about 9.5 billion tokens
